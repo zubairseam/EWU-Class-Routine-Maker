@@ -109,3 +109,10 @@ No license has been specified yet. Please contact the repository owner before re
 Made for a more organized semester. 💙
 
 </div>
+
+
+## Visitor counter
+
+The live site includes a small visitor counter showing total page visits and estimated unique browser visitors. Statistics are stored in Cloudflare D1.
+
+The Worker uses the `DB` binding configured in `wrangler.toml`. The production database is named `ewu-routine-stats`. A random browser identifier is stored in local storage to estimate unique visitors; clearing browser storage or using another browser/device may count as a new visitor.
